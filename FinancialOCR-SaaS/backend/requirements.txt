@@ -1,0 +1,44 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+python-dotenv==1.0.0
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.12.1
+pydantic-settings==2.1.0
+
+# OCR Engines
+paddleocr==2.7.0.3
+pytesseract==0.3.10
+easyocr==1.7.0
+google-cloud-vision==3.4.5
+azure-ai-formrecognizer==3.3.3
+
+# Image Processing
+opencv-python==4.8.1.78
+pillow==10.1.0
+scikit-image==0.22.0
+numpy==1.24.3
+
+# Table Detection
+layoutparser==0.3.1
+torch==2.1.1
+torchvision==0.16.1
+detectron2==0.6
+mmcv==2.1.0
+
+# Export Generation
+reportlab==4.0.7
+openpyxl==3.1.2
+xlsxwriter==3.1.4
+pypdf==3.17.1
+
+# Utilities
+requests==2.31.0
+aiofiles==23.2.1
+redis==5.0.1
+celery==5.3.4
+python-jose==3.3.0
+passlib==1.7.4
+bcrypt==4.1.1
